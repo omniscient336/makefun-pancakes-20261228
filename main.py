@@ -2,6 +2,7 @@
 
 Revised after a local run: ratio, leavening, rest, heat and bubble cue all
 fit inside 200 characters once the whipped-white trick replaced the garnish.
+Verified locally: 179 characters, inside the 200-character cap.
 """
 
 import os
